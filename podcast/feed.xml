@@ -9,6 +9,30 @@
  <itunes:author>Watt Else ?</itunes:author><itunes:owner><itunes:name>Watt Else ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattelse.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Chèque énergie et chauffage collectif : où l&#x27;envoyer ?</title><itunes:title>Chèque énergie et chauffage collectif : où l&#x27;envoyer ?</itunes:title><itunes:episode>16</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Chauffage collectif, pas de facture à ton nom : que faire de ton chèque énergie ? En HLM ou en logement-foyer, envoie le chèque papier par courrier simple au bailleur ou au gestionnaire, avec tes références. Le solde sert à payer les charges suivantes.
+En copropriété privée, les sources officielles ne disent rien noir sur blanc. Appelle le syndic, le bailleur ou le gestionnaire pour savoir s&#x27;il l&#x27;accepte. Le chèque ne peut être remis qu&#x27;à un professionnel qui a adhéré au dispositif (annuaire sur service-public.gouv.fr).
+Montant moyen : 150 € (chiffre 2025), soit environ un quart de la facture d&#x27;électricité annuelle d&#x27;un logement médian (2926 kWh × 0,2001 € ≈ 585 € par an, sans l&#x27;abonnement). Les chèques 2025 sont valables jusqu&#x27;au 31 mars 2027.
+Sources : service-public.gouv.fr (fiche F33667), Médiateur national de l&#x27;énergie (energie-info.fr), CRE, ADEME.
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-11-29) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• Service-public.gouv.fr – Chèque énergie (F33667) (2025-10-17) : https://www.service-public.gouv.fr/particuliers/vosdroits/F33667
+• Médiateur national de l&#x27;énergie (energie-info.fr) – Chèque énergie 2026 (2026-06-10) : https://www.energie-info.fr/cheque-energie-2026/
+• Service-public.gouv.fr (fourchette 48-277 €) et energie-info.fr – fiche pratique chèque énergie (détail par foyer, moyenne 150 €) (consultée le 2026-11-29 (page sans date ; service-public vérifié le 2025-10-17)) : https://www.energie-info.fr/fiche_pratique/cheque-energie/
+• Service-public.gouv.fr (règle) ; energie-info.fr (validité des chèques 2025, usage en une fois) (2026-06-10) : https://www.energie-info.fr/cheque-energie-2026/
+• Faits officiels fournis (tarif réglementé Base ; consommation médiane logement) + calcul (consultée le 2026-11-29) : https://www.service-public.gouv.fr/particuliers/vosdroits/F33667
+Musique : « Wallpaper » Kevin MacLeod (incompetech.com) — Licence CC BY 4.0 : creativecommons.org/licenses/by/4.0/
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/aM2AcW4rFzg</description><content:encoded><![CDATA[<p>Chauffage collectif, pas de facture à ton nom : que faire de ton chèque énergie ? En HLM ou en logement-foyer, envoie le chèque papier par courrier simple au bailleur ou au gestionnaire, avec tes références. Le solde sert à payer les charges suivantes.</p><p>En copropriété privée, les sources officielles ne disent rien noir sur blanc. Appelle le syndic, le bailleur ou le gestionnaire pour savoir s&#x27;il l&#x27;accepte. Le chèque ne peut être remis qu&#x27;à un professionnel qui a adhéré au dispositif (annuaire sur service-public.gouv.fr).</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>🎬 La vidéo : <a href="https://youtu.be/aM2AcW4rFzg">https://youtu.be/aM2AcW4rFzg</a><br>📖 Explications, sources et transcription : <a href="https://wattelse.pages.dev/videos/cheque-energie-et-chauffage-collectif-ou-l-envoyer.html">wattelse.pages.dev</a><br>⚡ La météo du courant chaque soir : <a href="https://t.me/wattelsefr">t.me/wattelsefr</a></p>]]></content:encoded>
+   <enclosure url="https://wattelse.pages.dev/podcast/episodes/short_ch-que-nergie-et-chauffage-collectif-peu.mp3" length="289345" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-210</guid><pubDate>Tue, 01 Dec 2026 11:30:52 +0000</pubDate>
+   <itunes:duration>00:00:24</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/aM2AcW4rFzg</link><podcast:transcript url="https://wattelse.pages.dev/podcast/episodes/short_ch-que-nergie-et-chauffage-collectif-peu.vtt" type="text/vtt" language="fr"/></item>
   <item><title>Pompe à chaleur : le devis peut oublier 96 € par an</title><itunes:title>Pompe à chaleur : le devis peut oublier 96 € par an</itunes:title><itunes:episode>15</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Watt the Fact ? Une pompe à chaleur ne coûte pas seulement ce qu&#x27;elle consomme. Si ta puissance souscrite passe de 6 à 12 kVA, l&#x27;abonnement passe de 190,81 € à 286,86 € par an : 96,05 € de plus, soit environ 8 € par mois. Passer de 6 à 9 kVA coûte 49,03 € de plus par an (tarif réglementé, option Base, en vigueur depuis le 1er août 2026 ; un contrat de marché a d&#x27;autres prix).
 La puissance nécessaire dépend du modèle de pompe. Demande à ton installateur sa puissance électrique (pas sa puissance de chauffage). Avec un Linky, regarde la puissance maximale atteinte, sur le compteur ou dans l&#x27;espace client du gestionnaire de réseau. Le premier changement de puissance après la pose du compteur est gratuit. Les suivants peuvent être facturés : ton fournisseur doit t&#x27;indiquer les frais.
