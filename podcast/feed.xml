@@ -9,6 +9,24 @@
  <itunes:author>Watt Else ?</itunes:author><itunes:owner><itunes:name>Watt Else ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattelse.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Abonnement de recharge à 5 €/mois : jusqu&#x27;à 60 € perdus ?</title><itunes:title>Abonnement de recharge à 5 €/mois : jusqu&#x27;à 60 € perdus ?</itunes:title><itunes:episode>19</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Pour savoir si ton abonnement de recharge est rentable, divise son prix mensuel par la remise qu&#x27;il te fait sur chaque kWh. Tu obtiens le nombre de kWh à recharger sur borne publique chaque mois. Compare-le à ta moyenne des 3 derniers mois.
+Si tu recharges surtout chez toi, tu n&#x27;as presque rien à y gagner. La recharge à domicile tourne autour de 654 kWh par an en valeur médiane (ADEME, mesurée dans 10 logements de juillet 2023 à juillet 2024), soit environ 54,5 kWh par mois. Au tarif réglementé Base à 0,2001 € le kWh (CRE, 01/08/2026), ça fait environ 10,9 € par mois, hors abonnement.
+Pour comparer les offres d&#x27;électricité, passe par le comparateur officiel du médiateur de l&#x27;énergie.
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-03) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+Musique : « Monkeys Spinning Monkeys » Kevin MacLeod (incompetech.com) — Licence CC BY 4.0 : creativecommons.org/licenses/by/4.0/
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/E-7KTBtp2IQ</description><content:encoded><![CDATA[<p>Pour comparer les offres d&#x27;électricité, passe par le comparateur officiel du médiateur de l&#x27;énergie.</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/E-7KTBtp2IQ">https://youtu.be/E-7KTBtp2IQ</a><br>Explications, sources et transcription : <a href="https://wattelse.pages.dev/videos/abonnement-de-recharge-a-5-mois-jusqu-a-60-perdus.html">wattelse.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattelsefr">t.me/wattelsefr</a></p>]]></content:encoded>
+   <enclosure url="https://wattelse.pages.dev/podcast/episodes/short_abonnement-de-recharge-moins-de-5-par-mo.mp3" length="168961" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-236</guid><pubDate>Fri, 04 Dec 2026 11:30:28 +0000</pubDate>
+   <itunes:duration>00:00:14</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/E-7KTBtp2IQ</link><podcast:transcript url="https://wattelse.pages.dev/podcast/episodes/short_abonnement-de-recharge-moins-de-5-par-mo.vtt" type="text/vtt" language="fr"/></item>
   <item><title>Heures creuses : sous 26 % de nuit, tu perds</title><itunes:title>Heures creuses : sous 26 % de nuit, tu perds</itunes:title><itunes:episode>18</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Avec les prix du tarif réglementé d&#x27;août 2026, l&#x27;option heures creuses est rentable si environ 26 % de tes kWh passent la nuit : (0,2142 − 0,2001) ÷ (0,2142 − 0,1589) = 26 %. Le médiateur parle d&#x27;« un quart », et parfois d&#x27;« un tiers » sur la même fiche. Ce calcul tombe sur 26 %.
 À 50 % la nuit, le logement médian (2 926 kWh par an) gagne environ 40 € par an. Sous 26 %, il perd de l&#x27;argent.
