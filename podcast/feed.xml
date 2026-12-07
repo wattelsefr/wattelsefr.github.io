@@ -9,6 +9,29 @@
  <itunes:author>Watt Else ?</itunes:author><itunes:owner><itunes:name>Watt Else ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattelse.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Poêle à bois interdit en 2027 ? Faux, vérifie le tien</title><itunes:title>Poêle à bois interdit en 2027 ? Faux, vérifie le tien</itunes:title><itunes:episode>22</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Non, personne ne vient chercher ton poêle à bois en 2027. Le règlement européen (UE) 2015/1185 encadre la mise sur le marché des appareils neufs. Sa révision, prévue au plus tard pour le 1er janvier 2024, a pris du retard. Ce texte n&#x27;oblige personne à remplacer un appareil déjà installé.
+Pour vérifier le tien : cherche sur ta facture ou sur la plaque de l&#x27;appareil la mention Flamme verte 7 étoiles, ou le rendement et le taux de monoxyde de carbone (CO). Les vraies restrictions sont locales et visent les vieux appareils et les foyers ouverts : renseigne-toi en mairie ou en préfecture.
+Aides au remplacement : elles dépendent de ta situation, renseigne-toi sur les sites officiels avant de te lancer.
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-06) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• EUR-Lex, Règlement (UE) 2015/1185 (2015-07-21) : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32015R1185
+• EUR-Lex, Règlement (UE) 2015/1185, annexe II (2015-07-21) : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32015R1185
+• EUR-Lex, Règlement (UE) 2015/1185, article 7 (2015-07-21) : https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX%3A32015R1185
+• Ministère de la Transition écologique, Coup de pouce « Chauffage » (2025-07-23) : https://www.ecologie.gouv.fr/politiques-publiques/coup-pouce-chauffage
+• Ministère de la Transition écologique (archives), plan d&#x27;action chauffage au bois (2021-07-23) : https://archive-2017-2022.ecologie.gouv.fr/presse/gouvernement-publie-plan-daction-reduire-50-emissions-particules-fines-du-chauffage-au-bois
+Musique : « Monkeys Spinning Monkeys » Kevin MacLeod (incompetech.com) — Licence CC BY 4.0 : creativecommons.org/licenses/by/4.0/
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/tyUaaDvie_Q</description><content:encoded><![CDATA[<p>Non, personne ne vient chercher ton poêle à bois en 2027. Le règlement européen (UE) 2015/1185 encadre la mise sur le marché des appareils neufs. Sa révision, prévue au plus tard pour le 1er janvier 2024, a pris du retard. Ce texte n&#x27;oblige personne à remplacer un appareil déjà installé.</p><p>Pour vérifier le tien : cherche sur ta facture ou sur la plaque de l&#x27;appareil la mention Flamme verte 7 étoiles, ou le rendement et le taux de monoxyde de carbone (CO). Les vraies restrictions sont locales et visent les vieux appareils et les foyers ouverts : renseigne-toi en mairie ou en préfecture.</p><p>Aides au remplacement : elles dépendent de ta situation, renseigne-toi sur les sites officiels avant de te lancer.</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/tyUaaDvie_Q">https://youtu.be/tyUaaDvie_Q</a><br>Explications, sources et transcription : <a href="https://wattelse.pages.dev/videos/poele-a-bois-interdit-en-2027-faux-verifie-le-tien.html">wattelse.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattelsefr">t.me/wattelsefr</a></p>]]></content:encoded>
+   <enclosure url="https://wattelse.pages.dev/podcast/episodes/short_po-le-bois-interdit-en-2027-ce-que-dit-l.mp3" length="198337" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-257</guid><pubDate>Mon, 07 Dec 2026 11:30:57 +0000</pubDate>
+   <itunes:duration>00:00:16</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/tyUaaDvie_Q</link><podcast:transcript url="https://wattelse.pages.dev/podcast/episodes/short_po-le-bois-interdit-en-2027-ce-que-dit-l.vtt" type="text/vtt" language="fr"/></item>
   <item><title>MaPrimeRénov&#x27; ignore la TVA : 12 100 € restent à payer</title><itunes:title>MaPrimeRénov&#x27; ignore la TVA : 12 100 € restent à payer</itunes:title><itunes:episode>21</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Avec MaPrimeRénov&#x27; en rénovation d&#x27;ampleur, l&#x27;aide est un pourcentage du prix HORS TAXES. Toi, tu paies TVA comprise.
 Exemple officiel : 20 000 € HT, ménage aux revenus intermédiaires, aide à 45 % = 9 000 €. Avec la TVA à 5,5 %, 21 100 €. Reste à charge : environ 12 100 €.
