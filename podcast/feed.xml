@@ -9,6 +9,29 @@
  <itunes:author>Watt Else ?</itunes:author><itunes:owner><itunes:name>Watt Else ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattelse.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Frigo à 55 € par an : pourquoi le four d&#x27;à côté compte</title><itunes:title>Frigo à 55 € par an : pourquoi le four d&#x27;à côté compte</itunes:title><itunes:episode>24</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Un frigo-congélateur consomme 277 kWh par an (valeur médiane mesurée par l&#x27;ADEME). Au tarif réglementé option Base, 277 kWh × 0,2001 € = 55 € par an, soit environ 4,60 € par mois.
+Il ne fabrique pas de froid : il rejette la chaleur de l&#x27;intérieur dans ta pièce. Une pièce fraîche lui donne moins de travail. Une source de chaleur juste à côté lui en donne plus.
+Ce soir, éloigne-le du four et du radiateur, essuie la grille arrière, dégivre dès 3 mm de givre, et vérifie que le joint de porte n&#x27;est pas abîmé : un joint usé peut faire grimper la consommation (conseils du médiateur national de l&#x27;énergie).
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-05) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• Faits officiels déjà vérifiés, fournis par la production + service-public.gouv.fr (actualité A18776, hausse moyenne de + 2,5 % au 1er août 2026) (consultée le 2026-12-05) : https://www.service-public.gouv.fr/particuliers/actualites/A18776
+• calcul : 277 kWh × 0,2001 € TTC (faits vérifiés fournis par la production) (consultée le 2026-12-05) : https://www.service-public.gouv.fr/particuliers/actualites/A18776
+• énergie-info (médiateur national de l&#x27;énergie), fiche « Réduire sa consommation d&#x27;énergie : gestes simples et efficaces » (consultée le 2026-12-05) : https://www.energie-info.fr/fiche_pratique/economies-energie/
+• énergie-info (médiateur national de l&#x27;énergie), fiche « Consommation électrique anormale » (consultée le 2026-12-05) : https://www.energie-info.fr/fiche_pratique/consommation-electricite-elevee/
+• ADEME, Agir pour la transition écologique, « Bien choisir son électroménager » (page non ouverte) (consultée le 2026-12-05 (contenu non lu directement)) : https://agirpourlatransition.ademe.fr/particuliers/mieux-consommer/electromenager/bien-choisir-electromenager
+Musique : « Fluffing a Duck » Kevin MacLeod (incompetech.com) — Licence CC BY 4.0 : creativecommons.org/licenses/by/4.0/
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/oLVyNcO8CGA</description><content:encoded><![CDATA[<p>Un frigo-congélateur consomme 277 kWh par an (valeur médiane mesurée par l&#x27;ADEME). Au tarif réglementé option Base, 277 kWh × 0,2001 € = 55 € par an, soit environ 4,60 € par mois.</p><p>Il ne fabrique pas de froid : il rejette la chaleur de l&#x27;intérieur dans ta pièce. Une pièce fraîche lui donne moins de travail. Une source de chaleur juste à côté lui en donne plus.</p><p>Ce soir, éloigne-le du four et du radiateur, essuie la grille arrière, dégivre dès 3 mm de givre, et vérifie que le joint de porte n&#x27;est pas abîmé : un joint usé peut faire grimper la consommation (conseils du médiateur national de l&#x27;énergie).</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/oLVyNcO8CGA">https://youtu.be/oLVyNcO8CGA</a><br>Explications, sources et transcription : <a href="https://wattelse.pages.dev/videos/frigo-a-55-par-an-pourquoi-le-four-d-a-cote-compte.html">wattelse.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattelsefr">t.me/wattelsefr</a></p>]]></content:encoded>
+   <enclosure url="https://wattelse.pages.dev/podcast/episodes/short_id-e-re-ue-mon-frigo-consomme-plus-en-hi.mp3" length="194593" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-253</guid><pubDate>Wed, 09 Dec 2026 11:30:42 +0000</pubDate>
+   <itunes:duration>00:00:16</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/oLVyNcO8CGA</link><podcast:transcript url="https://wattelse.pages.dev/podcast/episodes/short_id-e-re-ue-mon-frigo-consomme-plus-en-hi.vtt" type="text/vtt" language="fr"/></item>
   <item><title>Chèque énergie : as-tu droit à 277 € en 2027 ?</title><itunes:title>Chèque énergie : as-tu droit à 277 € en 2027 ?</itunes:title><itunes:episode>23</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Le chèque énergie 2027 sera versé en janvier au lieu d&#x27;avril : entre 48 € et 277 €, 150 € en moyenne, pour 5,8 millions de ménages (communiqué du ministère de l&#x27;Économie, 22/09/2026).
 Pour vérifier si tu y as droit : prends le revenu fiscal de référence de ton avis d&#x27;impôt de l&#x27;année N-2 et divise-le par tes unités de consommation (1 pour une personne seule, 1,8 pour un couple avec un enfant). Il faut rester sous 11 000 € par unité. Ensuite, passe par le simulateur officiel guichet.chequeenergie.gouv.fr.
