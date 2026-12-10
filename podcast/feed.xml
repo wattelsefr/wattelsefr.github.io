@@ -9,6 +9,26 @@
  <itunes:author>Watt Else ?</itunes:author><itunes:owner><itunes:name>Watt Else ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattelse.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>MaPrimeRénov&#x27; gelée ? Ton dossier notifié continue</title><itunes:title>MaPrimeRénov&#x27; gelée ? Ton dossier notifié continue</itunes:title><itunes:episode>25</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Un gel de MaPrimeRénov&#x27; jusqu&#x27;en 2027 ? C&#x27;est une hypothèse évoquée dans la presse, pas une décision. À recouper sur une source officielle.
+Le précédent : le guichet a fermé le 1er janvier 2026 et rouvert le 23 février 2026, environ 7 semaines (source : ministère de la Transition écologique). Seuls les nouveaux dossiers étaient bloqués. Aucun texte ne dit encore ce qui se passerait en 2027.
+À faire : sur maprimerenov.gouv.fr, regarde si ton dossier est « notifié » (accepté) ou seulement « déposé ». Le montant de ton aide est indiqué sur ton dossier. Elle est versée une fois les travaux finis. Ne commence jamais les travaux avant le dépôt.
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-07) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• Ministère de la Transition écologique, « Réouverture du guichet MaPrimeRénov&#x27; » (2026-02-23) : https://www.ecologie.gouv.fr/actualites/reouverture-du-guichet-maprimerenov
+• Ministère de la Transition écologique, communiqué « Suspension de MaPrimeRénov&#x27; » (2025-06-17) : https://www.ecologie.gouv.fr/presse/suspension-maprimerenov-gouvernement-precise-conditions-engage-concertation-lensemble
+Musique : « Wallpaper » Kevin MacLeod (incompetech.com) — Licence CC BY 4.0 : creativecommons.org/licenses/by/4.0/
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/fGTR8GEjTW4</description><content:encoded><![CDATA[<p>Un gel de MaPrimeRénov&#x27; jusqu&#x27;en 2027 ? C&#x27;est une hypothèse évoquée dans la presse, pas une décision. À recouper sur une source officielle.</p><p>Le précédent : le guichet a fermé le 1er janvier 2026 et rouvert le 23 février 2026, environ 7 semaines (source : ministère de la Transition écologique). Seuls les nouveaux dossiers étaient bloqués. Aucun texte ne dit encore ce qui se passerait en 2027.</p><p>À faire : sur maprimerenov.gouv.fr, regarde si ton dossier est « notifié » (accepté) ou seulement « déposé ». Le montant de ton aide est indiqué sur ton dossier. Elle est versée une fois les travaux finis. Ne commence jamais les travaux avant le dépôt.</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/fGTR8GEjTW4">https://youtu.be/fGTR8GEjTW4</a><br>Explications, sources et transcription : <a href="https://wattelse.pages.dev/videos/maprimerenov-gelee-ton-dossier-notifie-continue.html">wattelse.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattelsefr">t.me/wattelsefr</a></p>]]></content:encoded>
+   <enclosure url="https://wattelse.pages.dev/podcast/episodes/short_maprimer-nov-les-aides-pourraient-tre-su.mp3" length="254497" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-264</guid><pubDate>Thu, 10 Dec 2026 11:30:34 +0000</pubDate>
+   <itunes:duration>00:00:21</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/fGTR8GEjTW4</link><podcast:transcript url="https://wattelse.pages.dev/podcast/episodes/short_maprimer-nov-les-aides-pourraient-tre-su.vtt" type="text/vtt" language="fr"/></item>
   <item><title>Frigo à 55 € par an : pourquoi le four d&#x27;à côté compte</title><itunes:title>Frigo à 55 € par an : pourquoi le four d&#x27;à côté compte</itunes:title><itunes:episode>24</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Un frigo-congélateur consomme 277 kWh par an (valeur médiane mesurée par l&#x27;ADEME). Au tarif réglementé option Base, 277 kWh × 0,2001 € = 55 € par an, soit environ 4,60 € par mois.
 Il ne fabrique pas de froid : il rejette la chaleur de l&#x27;intérieur dans ta pièce. Une pièce fraîche lui donne moins de travail. Une source de chaleur juste à côté lui en donne plus.
