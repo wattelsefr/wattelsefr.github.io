@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://wattelse.pages.dev/sitemap.xml
+Sitemap: https://wattalors.pages.dev/sitemap.xml
