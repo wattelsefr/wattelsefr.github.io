@@ -9,6 +9,30 @@
  <itunes:author>Watt Else ?</itunes:author><itunes:owner><itunes:name>Watt Else ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattelse.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Combien consomme une pompe de piscine ? Environ 150 €</title><itunes:title>Combien consomme une pompe de piscine ? Environ 150 €</itunes:title><itunes:episode>26</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Une pompe de piscine consomme environ 747 kWh par an. C&#x27;est la valeur médiane mesurée par l&#x27;ADEME dans 9 logements, entre juillet 2023 et juillet 2024.
+Au tarif réglementé option Base du 1er août 2026 (environ 0,20 € le kWh), ça fait environ 150 € par an. C&#x27;est le coût total, pas l&#x27;économie possible.
+Le geste : au local technique, lis les heures de marche sur le programmateur. Chaque heure de filtration en moins, c&#x27;est de l&#x27;électricité en moins, tant que l&#x27;eau reste claire. Si le réglage passe par le coffret électrique, fais appel à un électricien qualifié (norme NF C 15-100).
+Pour comparer les offres d&#x27;électricité, utilise le comparateur officiel du médiateur national de l&#x27;énergie.
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-10) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• CRE, Comprendre les tarifs réglementés de vente d&#x27;électricité (grille février 2026, page mise à jour le 2026-01-20) (2026-01-20) : https://www.cre.fr/consommateurs/comprendre-les-tarifs-reglementes-de-vente-delectricite-trve.html
+• Médiateur national de l&#x27;énergie (energie-info.fr), Hausse du TRVE au 1er août 2026 (2026-07-28) : https://www.energie-info.fr/hausse-trve-electricite-aout-2026/
+• Faits officiels fournis (mesures sur 9 logements) et tarif réglementé Base 6 kVA (consultée le 2026-12-10) : https://www.cre.fr/consommateurs/comprendre-les-tarifs-reglementes-de-vente-delectricite-trve.html
+• Faits officiels fournis (tarif réglementé HP/HC 6 kVA) (consultée le 2026-12-10) : https://www.cre.fr/consommateurs/comprendre-les-tarifs-reglementes-de-vente-delectricite-trve.html
+• ADEME / ministère de l&#x27;Écologie, Réduire sa facture d&#x27;électricité (métadonnées du PDF : 2021-07-13) (2021-07-13) : https://www.ecologie.gouv.fr/sites/default/files/documents/guide-pratique-reduire-facture-electricite-1.pdf
+Musique : « Sneaky Snitch » Kevin MacLeod (incompetech.com) — Licence CC BY 4.0 : creativecommons.org/licenses/by/4.0/
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/zDy2HNsf_ro</description><content:encoded><![CDATA[<p>Une pompe de piscine consomme environ 747 kWh par an. C&#x27;est la valeur médiane mesurée par l&#x27;ADEME dans 9 logements, entre juillet 2023 et juillet 2024.</p><p>Au tarif réglementé option Base du 1er août 2026 (environ 0,20 € le kWh), ça fait environ 150 € par an. C&#x27;est le coût total, pas l&#x27;économie possible.</p><p>Le geste : au local technique, lis les heures de marche sur le programmateur. Chaque heure de filtration en moins, c&#x27;est de l&#x27;électricité en moins, tant que l&#x27;eau reste claire. Si le réglage passe par le coffret électrique, fais appel à un électricien qualifié (norme NF C 15-100).</p><p>Pour comparer les offres d&#x27;électricité, utilise le comparateur officiel du médiateur national de l&#x27;énergie.</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/zDy2HNsf_ro">https://youtu.be/zDy2HNsf_ro</a><br>Explications, sources et transcription : <a href="https://wattelse.pages.dev/videos/combien-consomme-une-pompe-de-piscine-environ-150.html">wattelse.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattelsefr">t.me/wattelsefr</a></p>]]></content:encoded>
+   <enclosure url="https://wattelse.pages.dev/podcast/episodes/short_la-piscine-combien-co-te-la-pompe-par-an.mp3" length="189409" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-279</guid><pubDate>Fri, 11 Dec 2026 11:30:33 +0000</pubDate>
+   <itunes:duration>00:00:15</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/zDy2HNsf_ro</link><podcast:transcript url="https://wattelse.pages.dev/podcast/episodes/short_la-piscine-combien-co-te-la-pompe-par-an.vtt" type="text/vtt" language="fr"/></item>
   <item><title>MaPrimeRénov&#x27; gelée ? Ton dossier notifié continue</title><itunes:title>MaPrimeRénov&#x27; gelée ? Ton dossier notifié continue</itunes:title><itunes:episode>25</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Un gel de MaPrimeRénov&#x27; jusqu&#x27;en 2027 ? C&#x27;est une hypothèse évoquée dans la presse, pas une décision. À recouper sur une source officielle.
 Le précédent : le guichet a fermé le 1er janvier 2026 et rouvert le 23 février 2026, environ 7 semaines (source : ministère de la Transition écologique). Seuls les nouveaux dossiers étaient bloqués. Aucun texte ne dit encore ce qui se passerait en 2027.
