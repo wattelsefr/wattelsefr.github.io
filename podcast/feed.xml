@@ -9,6 +9,27 @@
  <itunes:author>Watt alors ?</itunes:author><itunes:owner><itunes:name>Watt alors ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattalors.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Combien consomme un lave-vaisselle ? Environ 27 € par an</title><itunes:title>Combien consomme un lave-vaisselle ? Environ 27 € par an</itunes:title><itunes:episode>38</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Un lave-vaisselle consomme en médiane 135 kWh par an (ADEME, mesures dans 72 logements, juillet 2023 à juillet 2024). Au tarif réglementé option Base de 0,2001 € TTC le kWh (CRE, 1er août 2026), ça fait environ 27 € d&#x27;électricité par an.
+À la main, robinet ouvert, c&#x27;est de l&#x27;eau chaude qui coule en continu, chauffée par ton chauffe-eau, et elle aussi se paie. Si tu préfères laver à la main, deux bacs (un pour laver, un pour rincer) évitent de laisser couler le robinet.
+Le geste : machine pleine, programme éco, pas de rinçage avant. Le nombre de litres par cycle en programme éco est indiqué sur l&#x27;étiquette énergie de ta machine.
+Sources : ADEME, Consommation électrique annuelle des appareils domestiques (data.ademe.fr) ; CRE, open data des tarifs réglementés.
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-22) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• CRE, Comprendre les tarifs réglementés de vente d&#x27;électricité (TRVE) (2026-01-20) : https://www.cre.fr/consommateurs/comprendre-les-tarifs-reglementes-de-vente-delectricite-trve.html
+• ADEME, Nos conseils pour économiser l&#x27;eau à la maison (consultée le 2026-12-22 (non lue)) : https://agirpourlatransition.ademe.fr/particuliers/economiser/eau/conseils-economie-eau-maison
+• ADEME, étiquette énergie et conseils électroménager (page non lue) (consultée le 2026-12-22 (non lue)) : https://agirpourlatransition.ademe.fr/particuliers/maison/economies-denergie/20-solutions-reduire-consommation-delectricite
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/8J6uQLoKHQc</description><content:encoded><![CDATA[<p>Un lave-vaisselle consomme en médiane 135 kWh par an (ADEME, mesures dans 72 logements, juillet 2023 à juillet 2024). Au tarif réglementé option Base de 0,2001 € TTC le kWh (CRE, 1er août 2026), ça fait environ 27 € d&#x27;électricité par an.</p><p>À la main, robinet ouvert, c&#x27;est de l&#x27;eau chaude qui coule en continu, chauffée par ton chauffe-eau, et elle aussi se paie. Si tu préfères laver à la main, deux bacs (un pour laver, un pour rincer) évitent de laisser couler le robinet.</p><p>Le geste : machine pleine, programme éco, pas de rinçage avant. Le nombre de litres par cycle en programme éco est indiqué sur l&#x27;étiquette énergie de ta machine.</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/8J6uQLoKHQc">https://youtu.be/8J6uQLoKHQc</a><br>Explications, sources et transcription : <a href="https://wattalors.pages.dev/videos/combien-consomme-un-lave-vaisselle-environ-27-par-an.html">wattalors.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattalors">t.me/wattalors</a></p>]]></content:encoded>
+   <enclosure url="https://wattalors.pages.dev/podcast/episodes/short_le-lave-vaisselle-la-main-ou-en-machine.mp3" length="297548" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-346</guid><pubDate>Wed, 23 Dec 2026 11:30:50 +0000</pubDate>
+   <itunes:duration>00:00:24</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/8J6uQLoKHQc</link><podcast:transcript url="https://wattalors.pages.dev/podcast/episodes/short_le-lave-vaisselle-la-main-ou-en-machine.vtt" type="text/vtt" language="fr"/></item>
   <item><title>Maison de vacances fermée l&#x27;hiver : 110 € d&#x27;abonnement ?</title><itunes:title>Maison de vacances fermée l&#x27;hiver : 110 € d&#x27;abonnement ?</itunes:title><itunes:episode>37</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Une maison fermée continue de payer l&#x27;abonnement d&#x27;électricité tant que le contrat court. Environ 110 €, c&#x27;est 7 mois de l&#x27;abonnement au tarif réglementé option Base 6 kVA, par exemple d&#x27;octobre à avril (190,81 € TTC par an depuis le 1er août 2026, source CRE). Ce chiffre varie selon ton offre et ta puissance.
 Avant de résilier : sans courant, plus de chauffage hors gel, alors fais vider l&#x27;eau des tuyaux par un plombier. Toute intervention au tableau électrique relève d&#x27;un électricien qualifié (norme NF C 15-100).
