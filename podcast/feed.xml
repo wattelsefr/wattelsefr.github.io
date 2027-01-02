@@ -9,6 +9,28 @@
  <itunes:author>Watt alors ?</itunes:author><itunes:owner><itunes:name>Watt alors ?</itunes:name><itunes:email>wattelseproduction.studio@gmail.com</itunes:email></itunes:owner>
  <itunes:image href="https://wattalors.pages.dev/podcast/pochette.jpg"/><itunes:category text="Education"/><itunes:category text="Leisure"><itunes:category text="Home &amp; Garden"/></itunes:category>
  <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+  <item><title>Facture chauffage : la porte ouverte qui coûte cher</title><itunes:title>Facture chauffage : la porte ouverte qui coûte cher</itunes:title><itunes:episode>48</itunes:episode><itunes:episodeType>full</itunes:episodeType>
+   <description>Chauffer une seule pièce n&#x27;est pas toujours gagnant : l&#x27;économie vient des degrés en moins dans les pièces vides, et une porte ouverte laisse filer la chaleur.
+Repères officiels (France Rénov&#x27;, médiateur national de l&#x27;énergie) : 19 °C au salon, 16 à 17 °C dans les chambres la nuit, et environ 7 % d&#x27;énergie en moins par degré baissé. Chambre de bébé : entre 18 et 20 °C, à ne pas laisser froide.
+Le conseil officiel est de baisser le chauffage des pièces inoccupées, pas de le couper. Pour comparer les offres d&#x27;électricité : le comparateur officiel du médiateur national de l&#x27;énergie.
+Sources : france-renov.gouv.fr (bons gestes chauffage) ; energie-info.fr (fiche économies d&#x27;énergie).
+
+Sources :
+• CRE, open data des tarifs réglementés (option Base) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Base.csv
+• CRE, open data (option HP/HC) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_HPHC.csv
+• CRE, open data (option Tempo) (01/08/2026) : https://www.cre.fr/fileadmin/Documents/Open_data/Marches_de_detail/Option_Tempo.csv
+• RTE, règles du calendrier Tempo (consultée le 2026-12-29) : https://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/calendrier-des-offres-de-fourniture-de-type-tempo.html
+• ADEME, mesures « Consommation électrique annuelle des appareils domestiques » (Licence Ouverte) (2025-02-12) : https://data.ademe.fr/datasets/3gxeeilhd94k3mdkucjnff1t
+• France Rénov&#x27; (service public) - Les bons gestes en matière de chauffage (consultée le 2026-12-29) : https://france-renov.gouv.fr/bons-gestes-energetiques/chauffage
+• Médiateur national de l&#x27;énergie (energie-info.fr) - Réduire sa consommation d&#x27;énergie : gestes simples et efficaces (consultée le 2026-12-29) : https://energie-info.fr/fiche_pratique/je-fais-des-economies-denergie
+• CRE - Délibération 2026-147 (annexe B, barèmes TRVE) / faits officiels fournis (2026-07-15) : https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260715_2026-147_TRVE_Annexe_B.pdf
+• ADEME - Les bons gestes pour un chauffage plus économique (consultée le 2026-12-29 (non ouverte)) : https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/bons-gestes-chauffage-plus-economique
+Icônes : Fluent Emoji (Microsoft, MIT).
+
+La vidéo : https://youtu.be/7dtj0RH7C4w</description><content:encoded><![CDATA[<p>Chauffer une seule pièce n&#x27;est pas toujours gagnant : l&#x27;économie vient des degrés en moins dans les pièces vides, et une porte ouverte laisse filer la chaleur.</p><p>Repères officiels (France Rénov&#x27;, médiateur national de l&#x27;énergie) : 19 °C au salon, 16 à 17 °C dans les chambres la nuit, et environ 7 % d&#x27;énergie en moins par degré baissé. Chambre de bébé : entre 18 et 20 °C, à ne pas laisser froide.</p><p>Le conseil officiel est de baisser le chauffage des pièces inoccupées, pas de le couper. Pour comparer les offres d&#x27;électricité : le comparateur officiel du médiateur national de l&#x27;énergie.</p><p>Icônes : Fluent Emoji (Microsoft, MIT).</p><p>La vidéo : <a href="https://youtu.be/7dtj0RH7C4w">https://youtu.be/7dtj0RH7C4w</a><br>Explications, sources et transcription : <a href="https://wattalors.pages.dev/videos/facture-chauffage-la-porte-ouverte-qui-coute-cher.html">wattalors.pages.dev</a><br>La météo du courant chaque soir : <a href="https://t.me/wattalors">t.me/wattalors</a></p>]]></content:encoded>
+   <enclosure url="https://wattalors.pages.dev/podcast/episodes/short_watt-the-fact-chauffer-une-seule-pi-ce-c.mp3" length="293228" type="audio/mpeg"/>
+   <guid isPermaLink="false">wattelse-385</guid><pubDate>Sat, 02 Jan 2027 11:30:34 +0000</pubDate>
+   <itunes:duration>00:00:24</itunes:duration><itunes:explicit>false</itunes:explicit><link>https://youtu.be/7dtj0RH7C4w</link><podcast:transcript url="https://wattalors.pages.dev/podcast/episodes/short_watt-the-fact-chauffer-une-seule-pi-ce-c.vtt" type="text/vtt" language="fr"/></item>
   <item><title>Combien consomme une bouilloire ? Environ 6 € par an</title><itunes:title>Combien consomme une bouilloire ? Environ 6 € par an</itunes:title><itunes:episode>47</itunes:episode><itunes:episodeType>full</itunes:episodeType>
    <description>Une bouilloire consomme en médiane 32 kWh par an (mesures ADEME dans 38 logements, juillet 2023 à juillet 2024), soit environ 6 € par an au tarif réglementé Base 6 kVA en vigueur depuis le 1er août 2026 (environ 20 centimes le kWh, source CRE).
 Côté casserole, le médiateur national de l&#x27;énergie conseille de couvrir ses casseroles pour économiser l&#x27;énergie, parce que sans couvercle la chaleur s&#x27;échappe avec la vapeur.
